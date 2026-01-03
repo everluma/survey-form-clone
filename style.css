@@ -1,0 +1,148 @@
+body{
+    margin: auto;
+    padding: 20px;
+    /*height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;*/
+    background-color: rgb(204, 241, 250);
+    font-size: 18px;
+}
+
+
+.container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.one{
+background-color: azure;
+width: 700px;
+/*align-items: center;
+justify-content: center;*/
+border-top: 10px solid rgb(78, 181, 210);
+border-radius: 10px;
+padding: 15px;
+font-size: 18px;
+margin:15px auto;
+
+
+}
+
+.email{
+    color: lightslategrey;
+    font-size: 16px;
+}
+
+.prg2{
+    color: rgb(200, 54, 54);
+    font-size: 18px;
+   
+}
+
+.two{
+    background-color: azure;
+width: 700px;
+/*align-items: center;
+justify-content: center;*/
+margin-top: 15px;
+padding: 20px;
+border-radius: 10px;
+margin:15px auto;
+
+}
+
+
+/*input[type="text"] {
+    border: none;
+    border-color: 1px solid grey;
+    outline: none;
+
+
+}*/
+
+.star{
+
+    color: rgb(233, 66, 66);
+}
+
+
+.division{
+
+    background-color: azure;
+width: 700px;
+/*align-items: center;
+justify-content: center;*/
+margin-top: 15px;
+padding: 20px;
+border-radius: 10px;
+margin: 15px auto;
+
+}
+
+.division label {
+    display: block;
+    margin-bottom: 9px;
+}
+
+.onebtn{
+    padding: 7px 18px;
+    margin: 14px ;
+    border-radius: 8px;
+    font-size: 15px;
+    color: rgb(71, 119, 196);
+    border: none;
+    box-shadow: .5px 2px 5px black;
+    cursor: pointer;
+    font-weight: bold;
+   
+}
+
+.twobtn{
+    border: none;
+    text-align: right;
+    /* position: absolute; */
+    color: forestgreen;
+    background-color: transparent;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    /* margin: auto; */
+}
+
+.btn-wrap{
+    width: 740px;
+     display: flex; 
+    justify-content: space-between;
+    margin-top: 20px auto;
+    align-items: center;
+    padding: 0;
+}
+
+.fter{
+    width: 740px;
+    font-size: 14px;
+    color: rgb(91, 91, 91);
+    margin: 30px auto;
+}
+
+.ptwo{
+    text-align: center;
+}
+
+.ankor{
+    color:  rgb(91, 91, 91);
+}
+
+.opne{
+    text-align: center;
+    font-size: 28px;
+    
+}
+
+.ftrmdl{
+
+}
